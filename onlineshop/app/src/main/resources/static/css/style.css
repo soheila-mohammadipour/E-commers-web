@@ -1,0 +1,147 @@
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.color-green {
+    color: green;
+}
+
+.color-red {
+    color: red;
+}
+
+.fs-10em {
+    font-size: 10em;
+}
+
+.hidden {
+    display: none;
+}
+
+.swiper .slider-title {
+    position: relative;
+    bottom: 50px;
+    left: 0;
+    background: rgba(0, 0, 0, 0.4);
+    width: 100%;
+    padding: 10px 20px;
+    color: #Fff;
+}
+
+.product-color {
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+    border-radius: 50%;
+    margin: 2px;
+    border: 2px solid #333;
+}
+
+.product-color.active {
+    border: 4px solid #07e500;
+}
+
+.product-size {
+    display: inline-block;
+    background: #eee;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    padding: 3px 5px;
+    margin: 3px;
+}
+
+.product-size.active {
+    border: 2px solid #3300ff;
+}
+
+.parallax {
+    background-color: #DCD4C9;
+    background-image: url('/src/img/parallax.jpg');
+    min-height: 430px;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto;
+}
+
+.footer-holder {
+    background-color: #282828;
+}
+
+.footer-holder * {
+    color: #ddd !important;
+}
+
+.footer-icon {
+    background: #525252;
+    font-size: 26px;
+    width: 46px;
+    height: 46px;
+    text-align: center;
+    border-radius: 50%;
+    padding: 5px;
+    display: inline-block;
+    margin-right: 15px;
+}
+
+#footer-about {
+    font-size: 22px;
+}
+
+#footer-address p,
+#footer-phone p,
+#footer-mail p {
+    display: inline-block;
+}
+
+.product-category-item {
+    text-align: center;
+    text-decoration: none;
+    color: #222;
+    margin: 5px auto;
+    transition: all 0.3s ease;
+}
+
+#product-category-holder a {
+    text-decoration: none;
+}
+
+.product-category-image {
+    background-color: #eee;
+    padding: 10px;
+    text-align: center;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    margin: 5px auto;
+}
+
+.product-category-image img {
+    transition: all 0.3s ease;
+}
+
+.product-category-item:hover .product-category-image img {
+    transform: scale(1.5) rotate(-30deg);
+}
+
+#main-loading {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 99999;
+    background-color: #fff;
+    text-align: center;
+    padding-top: 10%;
+}
+
+#main-loading #lottie-container {
+    width: 300px;
+    height: 300px;
+    margin: 0 auto;
+}
+
+.table-footer tr td {
+    background-color: #d0d0d0;
+}

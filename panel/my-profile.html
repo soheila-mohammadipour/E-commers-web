@@ -1,0 +1,204 @@
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang=""> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang=""> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang=""> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang=""> <!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>OnlineShop - Panel</title>
+    <meta name="description" content="OnlineShop - Panel">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/normalize.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/themify-icons.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/pe-icon-7-stroke.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/flag-icon.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/cs-skin-elastic.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/style.css">
+
+    <link href="/src/libs/ElaAdmin-master/assets/css/chartist.min.css" rel="stylesheet">
+    <link href="/src/libs/ElaAdmin-master/assets/css/jqvmap.min.css" rel="stylesheet">
+
+    <link href="/src/libs/ElaAdmin-master/assets/css/fullcalendar.min.css" rel="stylesheet" />
+    <link href="/src/css/panel.css" rel="stylesheet" />
+
+</head>
+
+<body>
+
+    <div id="left-nav-holder"></div>
+    <!-- Right Panel -->
+    <div id="right-panel" class="right-panel">
+        <div id="top-header-holder"></div>
+        <!-- Content -->
+        <div class="content" style="min-height: 847px;">
+            <!-- Animated -->
+            <div class="animated fadeIn">
+                <div class="row">
+                    <div class="col-lg-12 col-md-12">
+
+                        <div class="card">
+                            <div class="card-header">
+                                <strong class="card-title">Edit Profile</strong>
+                                <a href="change-pass.html" class="btn btn-info btn-sm float-right">Change Password</a>
+
+                            </div>
+
+                            <div class="card-body card-block">
+                                <div class="mb-3">
+                                    <label for="firstname" class="form-label">FirstName</label>
+                                    <input type="text" class="form-control" id="firstname">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="lastname" class="form-label">LastName</label>
+                                    <input type="text" class="form-control" id="lastname">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="username" class="form-label">Username</label>
+                                    <input type="text" disabled="disabled" readonly="readonly" class="form-control"
+                                        id="username">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mobile" class="form-label">Mobile</label>
+                                    <input type="text" class="form-control" id="mobile">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="tel" class="form-label">Tel</label>
+                                    <input type="text" class="form-control" id="tel">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="address" class="form-label">Address</label>
+                                    <input type="text" class="form-control" id="address">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="postalCode" class="form-label">PostalCode</label>
+                                    <input type="text" class="form-control" id="postalCode">
+                                </div>
+                                <button onclick="submitData()" type="submit" class="btn btn-success btn-block mt-2">
+                                    <i class="fa fa-save fa-lg"></i>&nbsp;<span>Save</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- .animated -->
+        </div>
+        <!-- /.content -->
+        <div id="bottom-footer-holder"></div>
+    </div>
+    <!-- /#right-panel -->
+
+    <!-- Scripts -->
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/popper.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/bootstrap.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.matchHeight.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/main.js"></script>
+
+    <!--  Chart js -->
+    <script src="/src/libs/ElaAdmin-master/assets/js/Chart.bundle.min.js"></script>
+
+    <!--Chartist Chart-->
+    <script src="/src/libs/ElaAdmin-master/assets/js/chartist.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/chartist-plugin-legend.min.js"></script>
+
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.flot.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.flot.pie.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.flot.spline.min.js"></script>
+
+    <script src="/src/libs/ElaAdmin-master/assets/js/moment.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/fullcalendar.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/init/fullcalendar-init.js"></script>
+
+    <script src="/src/libs/swal-11.14.1/sweetalert2@11.js"></script>
+    <script src="/src/script/cookies.js"></script>
+    <script src="/src/script/utils.js"></script>
+    <script src="/src/script/api.js"></script>
+
+    <script src="/src/script/panel.js"></script>
+
+    <script>
+        CURRENT_NAV_ITEM = "profile";
+
+        let dataItem = null;
+        jQuery(document).ready(function () {
+            getAPI(baseUrl + 'user/get-info', function (data) {
+                dataItem = data;
+                jQuery("#firstname").val(data.customer.firstname);
+                jQuery("#lastname").val(data.customer.lastname);
+                jQuery("#username").val(data.username);
+                jQuery("#mobile").val(data.mobile);
+                jQuery("#email").val(data.email);
+                jQuery("#tel").val(data.customer.tel);
+                jQuery("#address").val(data.customer.address);
+                jQuery("#postalCode").val(data.customer.postalCode);
+            }, false, function (err) {
+                console.error(err);
+            }, true);
+        });
+
+        function submitData() {
+            let data = {
+                id: dataItem.id,
+                firstname: jQuery("#firstname").val(),
+                lastname: jQuery("#lastname").val(),
+                mobile: jQuery("#mobile").val(),
+                email: jQuery("#email").val(),
+                tel: jQuery("#tel").val(),
+                address: jQuery("#address").val(),
+                postalCode: jQuery("#postalCode").val(),
+
+            };
+            if (data.firstname == '') {
+                showError('Please enter firstname');
+                return;
+            }
+            if (data.lastname == '') {
+                showError('Please enter lastname');
+                return;
+            }
+            if (data.mobile == '') {
+                showError('Please enter mobile');
+                return;
+            }
+            if (data.email == '') {
+                showError('Please enter email');
+                return;
+            }
+            if (data.tel == '') {
+                showError('Please enter tel');
+                return;
+            }
+            if (data.address == '') {
+                showError('Please enter address');
+                return;
+            }
+            if (data.postalCode == '') {
+                showError('Please enter postalCode');
+                return;
+            }
+
+            putAPI(baseUrl + 'user/update-profile', data, function (result) {
+                console.log(result);
+                showSuccess("Data Saved successfully", 1500);
+                setTimeout(function () {
+                    location.href = location.href;
+                }, 2000);
+            }, false, function (err) {
+
+            }, true);
+        }
+    </script>
+</body>
+
+</html>

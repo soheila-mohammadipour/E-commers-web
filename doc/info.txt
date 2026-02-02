@@ -1,0 +1,41 @@
+✅ Create Project
+✅ Nav + getAPI
+✅ Slider + lib(swiper)
+✅ New + Popular Products
+✅ Parallax + Footer
+✅ Products Page (Top)
+✅ Products Page (Down)
+✅ Product by category page
+✅ Blog Page
+✅ Single Blog Page (Article)
+✅ About + Loading
+✅ Single Product Page
+✅ Add to Basket
+✅ Basket Page
+✅ Payment Page
+✅ Go to Payment
+✅ Verify Page
+✅ Login Page
+✅ Login + PostAPI
+✅ Auth Token Management
+✅ Panel
+✅ Navigation (List)
+✅ Navigation (Add)
+✅ Navigation (Delete)
+✅ Navigation (Edit)
+✅ Navigation (Change Order)
+✅ Content Management
+✅ HTML Editor
+✅ File Manager
+✅ Slider Management + Uploader
+✅ Blog Management
+✅ Product Category Management
+✅ Size + Color Management
+✅ Product Management
+✅ User Management + Change Pass
+✅ Logout
+✅ Check Permission
+✅ Orders
+✅ Order Details
+✅ User Profile
+User Invoice Detials

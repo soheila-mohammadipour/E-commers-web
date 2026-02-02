@@ -1,0 +1,122 @@
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang=""> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang=""> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang=""> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang=""> <!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>OnlineShop - Panel</title>
+    <meta name="description" content="OnlineShop - Panel">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/normalize.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/themify-icons.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/pe-icon-7-stroke.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/flag-icon.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/cs-skin-elastic.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/style.css">
+
+    <link href="/src/libs/ElaAdmin-master/assets/css/chartist.min.css" rel="stylesheet">
+    <link href="/src/libs/ElaAdmin-master/assets/css/jqvmap.min.css" rel="stylesheet">
+
+    <link href="/src/libs/ElaAdmin-master/assets/css/fullcalendar.min.css" rel="stylesheet" />
+    <link href="/src/css/panel.css" rel="stylesheet" />
+
+</head>
+
+<body>
+
+    <div id="left-nav-holder"></div>
+    <!-- Right Panel -->
+    <div id="right-panel" class="right-panel">
+        <div id="top-header-holder"></div>
+        <!-- Content -->
+        <div class="content" style="min-height: 847px;">
+            <!-- Animated -->
+            <div class="animated fadeIn">
+                <div class="row">
+                    <div class="col-lg-12 col-md-12">
+
+                        <div class="card">
+                            <div class="card-header">
+                                <strong class="card-title">Orders List</strong>
+                            </div>
+                            <div class="table-stats order-table ov-h">
+                                <table class="table ">
+                                    <thead>
+                                        <tr>
+                                            <th>No</th>
+                                            <th>Date</th>
+                                            <th>Status</th>
+                                            <th>Amount</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="data-holder">
+
+                                    </tbody>
+                                </table>
+                            </div> <!-- /.table-stats -->
+                        </div>
+
+                        <div class="card p-3">
+                            <nav>
+                                <ul class="pagination justify-content-center m-0" id="bottom-pagination">
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- .animated -->
+        </div>
+        <!-- /.content -->
+        <div id="bottom-footer-holder"></div>
+    </div>
+    <!-- /#right-panel -->
+
+    <!-- Scripts -->
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/popper.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/bootstrap.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.matchHeight.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/main.js"></script>
+
+    <!--  Chart js -->
+    <script src="/src/libs/ElaAdmin-master/assets/js/Chart.bundle.min.js"></script>
+
+    <!--Chartist Chart-->
+    <script src="/src/libs/ElaAdmin-master/assets/js/chartist.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/chartist-plugin-legend.min.js"></script>
+
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.flot.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.flot.pie.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.flot.spline.min.js"></script>
+
+    <script src="/src/libs/ElaAdmin-master/assets/js/moment.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/fullcalendar.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/init/fullcalendar-init.js"></script>
+
+    <script src="/src/libs/swal-11.14.1/sweetalert2@11.js"></script>
+    <script src="/src/script/cookies.js"></script>
+    <script src="/src/script/utils.js"></script>
+    <script src="/src/script/api.js"></script>
+
+    <script src="/src/script/panel.js"></script>
+    <script src="/src/script/panel/order.js"></script>
+
+    <script>
+        CURRENT_NAV_ITEM = "orders";
+
+        jQuery(document).ready(function () {
+            getOrders();
+        });
+    </script>
+</body>
+
+</html>

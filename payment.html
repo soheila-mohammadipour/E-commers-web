@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnlineShop</title>
+  <link rel="stylesheet" href="src/libs/bootstrap-5.3.3-dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="src/libs/icons-1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="src/libs/swiper-11.1.14/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="src/css/style.css" />
+</head>
+
+<body>
+
+  <div id="site-top-nav"></div>
+
+  <div class="container p-5">
+    <div class="row">
+      <div class="col">
+        <div class="card">
+          <div class="card-header">
+            Payment Information
+          </div>
+          <div class="card-body">
+            <div>
+              <table class="table table-striped table-hover">
+                <thead>
+                  <tr>
+                    <th scope="col">Product</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Quantity</th>
+                  </tr>
+                </thead>
+                <tbody class="table-group-divider" id="basket-table">
+                </tbody>
+                <tfoot class="table-footer" id="basket-table-footer">
+                </tfoot>
+              </table>
+              <br/>
+              <div>
+                <div class="mb-3">
+                  <label for="gateway" class="form-label">Payment Type</label>
+                  <select class="form-control" id="gateway"></select>
+                </div>
+              </div>
+              <a class="btn btn-success" onclick="goToPayment()"><i class="bi bi-credit-card-2-back"></i> Proceed to payment</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <div class="card-header">
+            User Information
+          </div>
+          <div class="card-body">
+            <div>
+              <div class="mb-3">
+                <label for="firstname" class="form-label">FirstName</label>
+                <input type="text" class="form-control" id="firstname">
+              </div>
+              <div class="mb-3">
+                <label for="lastname" class="form-label">LastName</label>
+                <input type="text" class="form-control" id="lastname">
+              </div>
+              <div class="mb-3">
+                <label id="username-lbl" for="username" class="form-label">Username</label>
+                <input type="text" class="form-control" id="username">
+              </div>
+              <div class="mb-3">
+                <label id="password-lbl" for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email">
+              </div>
+              <div class="mb-3">
+                <label for="mobile" class="form-label">Mobile</label>
+                <input type="text" class="form-control" id="mobile">
+              </div>
+              <div class="mb-3">
+                <label for="tel" class="form-label">Tel</label>
+                <input type="text" class="form-control" id="tel">
+              </div>
+              <div class="mb-3">
+                <label for="address" class="form-label">Address</label>
+                <input type="text" class="form-control" id="address">
+              </div>
+              <div class="mb-3">
+                <label for="postalCode" class="form-label">PostalCode</label>
+                <input type="text" class="form-control" id="postalCode">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-bottom-footer"></div>
+
+  <div id="main-loading">
+    <div id="lottie-container"></div>
+    <p>Please Wait...</p>
+  </div>
+
+  <script src="src/libs/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="src/libs/jquery-3.7.1/jquery-3.7.1.min.js"></script>
+  <script src="src/libs/swiper-11.1.14/swiper-bundle.min.js"></script>
+  <script src="src/libs/lottie-5.9.6/lottie.min.js"></script>
+  <script src="src/libs/swal-11.14.1/sweetalert2@11.js"></script>
+  <script src="src/script/utils.js"></script>
+  <script src="src/script/api.js"></script>
+  <script src="src/script/cookies.js"></script>
+  <script src="src/script/site.js"></script>
+  <script src="src/script/pages/payment.js"></script>
+</body>
+
+</html>

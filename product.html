@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnlineShop</title>
+  <link rel="stylesheet" href="src/libs/bootstrap-5.3.3-dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="src/libs/icons-1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="src/libs/swiper-11.1.14/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="src/css/style.css" />
+</head>
+
+<body>
+
+  <div id="site-top-nav"></div>
+
+  <div class="container p-5">
+    <div class="row">
+      <div class="col">
+        <div class="text-center">
+          <img id="product-image" class="rounded" width="100%" />
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <div class="card-header" id="product-title">
+          </div>
+          <div class="card-body">
+            <h4>Color</h4>
+            <div id="product-color-holder"></div>
+            <h4>Size</h4>
+            <div id="product-size-holder"></div>
+            <br/>
+            <div>
+              <h5 id="product-price"></h5>
+            </div>
+            <div class="pt-4">
+              <a class="btn btn-primary" onclick="addToBasket()">
+                <i class="bi bi-cart-plus"></i> Add to basket
+              </a>
+            </div>
+            <hr />
+            <p class="card-text" id="product-description"></p>
+          </div>
+          <div class="card-footer text-muted">
+            <i class="bi bi-calendar-week"></i>
+            <span id="product-date"></span>
+            <i class="bi bi-eye-fill ms-3"></i>
+            <span id="product-view"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="site-bottom-footer"></div>
+
+
+  <div id="main-loading">
+    <div id="lottie-container"></div>
+    <p>Please Wait...</p>
+  </div>
+
+  <script src="src/libs/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="src/libs/jquery-3.7.1/jquery-3.7.1.min.js"></script>
+  <script src="src/libs/swiper-11.1.14/swiper-bundle.min.js"></script>
+  <script src="src/libs/lottie-5.9.6/lottie.min.js"></script>
+  <script src="src/libs/swal-11.14.1/sweetalert2@11.js"></script>
+  <script src="src/script/utils.js"></script>
+  <script src="src/script/api.js"></script>
+  <script src="src/script/cookies.js"></script>
+  <script src="src/script/site.js"></script>
+  <script src="src/script/basket.js"></script>
+  <script src="src/script/pages/product.js"></script>
+</body>
+
+</html>

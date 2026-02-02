@@ -1,0 +1,202 @@
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang=""> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang=""> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang=""> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang=""> <!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>OnlineShop - Panel</title>
+    <meta name="description" content="OnlineShop - Panel">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/normalize.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/themify-icons.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/pe-icon-7-stroke.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/flag-icon.min.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/cs-skin-elastic.css">
+    <link rel="stylesheet" href="/src/libs/ElaAdmin-master/assets/css/style.css">
+
+    <link href="/src/libs/ElaAdmin-master/assets/css/chartist.min.css" rel="stylesheet">
+    <link href="/src/libs/ElaAdmin-master/assets/css/jqvmap.min.css" rel="stylesheet">
+
+    <link href="/src/libs/ElaAdmin-master/assets/css/fullcalendar.min.css" rel="stylesheet" />
+    <link href="/src/libs/summernote-0.9.0/summernote.min.css" rel="stylesheet" />
+    <link href="/src/css/panel.css" rel="stylesheet" />
+
+</head>
+
+<body>
+
+    <div id="left-nav-holder"></div>
+    <!-- Right Panel -->
+    <div id="right-panel" class="right-panel">
+        <div id="top-header-holder"></div>
+        <!-- Content -->
+        <div class="content" style="min-height: 847px;">
+            <!-- Animated -->
+            <div class="animated fadeIn">
+                <div class="row">
+                    <div class="col-lg-12 col-md-12">
+
+                        <div class="card">
+                            <div class="card-header">
+                                <strong class="card-title">Add New Product</strong>
+                                <a onclick="backToList()" class="btn btn-info color-white btn-sm float-right">Return</a>
+                            </div>
+
+                            <div class="card-body card-block">
+                                <div class="form-group">
+                                    <label for="title" class=" form-control-label">Title</label>
+                                    <input type="text" id="title" placeholder="Enter Title" class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <label for="price" class=" form-control-label">Price</label>
+                                    <input type="number" id="price" placeholder="Enter Price" class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <label for="colors" class=" form-control-label">Colors</label>
+                                    <select id="colors" class="form-control" multiple="multiple">
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="sizes" class=" form-control-label">Sizes</label>
+                                    <select id="sizes" class="form-control" multiple="multiple">
+                                    </select>
+                                </div>
+                                <div class="form-group" id="file-upload-holder">
+                                </div>
+                                <div class="form-group">
+                                    <label for="description" class=" form-control-label">Description</label>
+                                    <div id="description"></div>
+                                </div>
+                                <button onclick="submitData()" type="submit" class="btn btn-success btn-block mt-2">
+                                    <i class="fa fa-save fa-lg"></i>&nbsp;<span>Save</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- .animated -->
+        </div>
+        <!-- /.content -->
+        <div id="bottom-footer-holder"></div>
+    </div>
+    <!-- /#right-panel -->
+
+    <!-- Scripts -->
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/popper.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/bootstrap.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.matchHeight.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/main.js"></script>
+
+    <!--  Chart js -->
+    <script src="/src/libs/ElaAdmin-master/assets/js/Chart.bundle.min.js"></script>
+
+    <!--Chartist Chart-->
+    <script src="/src/libs/ElaAdmin-master/assets/js/chartist.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/chartist-plugin-legend.min.js"></script>
+
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.flot.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.flot.pie.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/jquery.flot.spline.min.js"></script>
+
+    <script src="/src/libs/ElaAdmin-master/assets/js/moment.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/fullcalendar.min.js"></script>
+    <script src="/src/libs/ElaAdmin-master/assets/js/init/fullcalendar-init.js"></script>
+
+    <script src="/src/libs/swal-11.14.1/sweetalert2@11.js"></script>
+    <script src="/src/libs/summernote-0.9.0/summernote.min.js"></script>
+    <script src="/src/script/cookies.js"></script>
+    <script src="/src/script/utils.js"></script>
+    <script src="/src/script/api.js"></script>
+
+    <script src="/src/script/panel.js"></script>
+    <script src="/src/script/panel/product.js"></script>
+
+    <script>
+        CURRENT_NAV_ITEM = "products";
+        let cid = null;
+
+        jQuery(document).ready(function () {
+            loadUploader();
+            jQuery('#description').summernote();
+            cid = localStorage.getItem('product_cid');
+            fillColors();
+            fillSizes();
+        });
+
+        function submitData() {
+            let data = {
+                category: { id: cid },
+                title: jQuery("#title").val(),
+                price: jQuery("#price").val(),
+                description: jQuery("#description").summernote('code'),
+                colors: [],
+                sizes: []
+            };
+            if (data.title == '') {
+                showError('Please enter title');
+                return;
+            }
+            if (data.price == '') {
+                showError('Please enter price');
+                return;
+            }
+            if (data.description == '') {
+                showError('Please enter description');
+                return;
+            }
+
+            if (uploadedFile == null) {
+                showError('Please upload product image');
+                return;
+            }
+
+            data.image = {
+                id: uploadedFile.id
+            };
+
+            let colors = jQuery("#colors").val();
+            let sizes = jQuery("#sizes").val();
+
+            if (colors.length == 0) {
+                showError("Please select color");
+                return;
+            }
+
+            if (sizes.length == 0) {
+                showError("Please select size");
+                return;
+            }
+
+            for (let i = 0; i < colors.length; i++) {
+                let item = colors[i];
+                data.colors.push({ id: +item });
+            }
+
+            for (let i = 0; i < sizes.length; i++) {
+                let item = sizes[i];
+                data.sizes.push({ id: +item });
+            }
+
+            postAPI(baseUrl + 'product/add', data, function (result) {
+                console.log(result);
+                showSuccess("Data Saved successfully", 1500);
+                setTimeout(function () {
+                    location.href = 'product-list.html?cid=' + cid;
+                }, 2000);
+            }, false, function (err) {
+
+            }, true);
+        }
+    </script>
+</body>
+
+</html>

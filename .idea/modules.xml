@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/E-Commers-web.iml" filepath="$PROJECT_DIR$/.idea/E-Commers-web.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/03/onlineshop/app/app.iml" filepath="$PROJECT_DIR$/backend/03/onlineshop/app/app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/03/onlineshop/common/common.iml" filepath="$PROJECT_DIR$/backend/03/onlineshop/common/common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/03/onlineshop/dataaccess/dataaccess.iml" filepath="$PROJECT_DIR$/backend/03/onlineshop/dataaccess/dataaccess.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/03/onlineshop/doc/doc.iml" filepath="$PROJECT_DIR$/backend/03/onlineshop/doc/doc.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/03/onlineshop/onlineshop.iml" filepath="$PROJECT_DIR$/backend/03/onlineshop/onlineshop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend/03/onlineshop/service/service.iml" filepath="$PROJECT_DIR$/backend/03/onlineshop/service/service.iml" />
+    </modules>
+  </component>
+</project>

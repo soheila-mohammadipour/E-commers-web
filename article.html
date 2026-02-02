@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnlineShop</title>
+  <link rel="stylesheet" href="src/libs/bootstrap-5.3.3-dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="src/libs/icons-1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="src/libs/swiper-11.1.14/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="src/css/style.css" />
+</head>
+
+<body>
+
+  <div id="site-top-nav"></div>
+  <div class="container ps-5 pt-5">
+    <div class="row">
+      <div class="col">
+        <a href="/blog.html" class="btn btn-primary float-start"><i class="bi bi-arrow-left"></i> Return</a>
+      </div>
+    </div>
+  </div>
+  <div class="container p-5 pt-2" id="blog-holder">
+    <div class="card text-center">
+      <div class="card-header" id="blog-title">
+      </div>
+      <div class="card-body">
+        <h5 class="card-title" id="blog-subtitle"></h5>
+        <div class="text-center">
+          <img id="blog-image" class="rounded" width="50%"/>
+        </div>
+        <p class="card-text" id="blog-description"></p>
+      </div>
+      <div class="card-footer text-muted">
+        <i class="bi bi-calendar-week"></i>
+        <span id="blog-date"></span>
+        <i class="bi bi-eye-fill ms-3"></i>
+        <span id="blog-view"></span>
+      </div>
+    </div>
+  </div>
+  
+  <div id="site-bottom-footer"></div>
+
+  <div id="main-loading">
+    <div id="lottie-container"></div>
+    <p>Please Wait...</p>
+  </div>
+
+  <script src="src/libs/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="src/libs/jquery-3.7.1/jquery-3.7.1.min.js"></script>
+  <script src="src/libs/swiper-11.1.14/swiper-bundle.min.js"></script>
+  <script src="src/libs/lottie-5.9.6/lottie.min.js"></script>
+  <script src="src/libs/swal-11.14.1/sweetalert2@11.js"></script>
+  <script src="src/script/utils.js"></script>
+  <script src="src/script/api.js"></script>
+  <script src="src/script/site.js"></script>
+  <script src="src/script/pages/article.js"></script>
+</body>
+
+</html>
